@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS users (tg_id INTEGER PRIMARY KEY, tg_username TEXT, username TEXT NOT NULL, password_enc TEXT NOT NULL, id_city INTEGER, token TEXT, created_at TEXT DEFAULT CURRENT_TIMESTAMP, remind_on INTEGER DEFAULT 1, remind_min INTEGER DEFAULT 15);
+CREATE TABLE IF NOT EXISTS login_state (tg_id INTEGER PRIMARY KEY, step TEXT NOT NULL, username TEXT, password_enc TEXT);
+CREATE TABLE IF NOT EXISTS sent_reminders (tg_id INTEGER NOT NULL, d TEXT NOT NULL, key TEXT NOT NULL, PRIMARY KEY (tg_id, d, key));
+CREATE TABLE IF NOT EXISTS schedule_snapshots (tg_id INTEGER NOT NULL, d TEXT NOT NULL, data TEXT NOT NULL, PRIMARY KEY (tg_id, d));
+CREATE TABLE IF NOT EXISTS schedule_cache (tg_id INTEGER NOT NULL, d TEXT NOT NULL, data TEXT NOT NULL, fetched_at INTEGER NOT NULL, PRIMARY KEY (tg_id, d));

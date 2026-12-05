@@ -1,0 +1,1 @@
+{ "name": "schedule-bot", "private": true, "dependencies": { "@cloudflare/containers": "latest" }, "devDependencies": { "wrangler": "latest" } }
