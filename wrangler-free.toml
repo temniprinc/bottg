@@ -1,0 +1,14 @@
+name = 'schedule-bot-free'
+main = 'worker-free.js'
+compatibility_date = '2025-06-01'
+
+[triggers]
+crons = ['* * * * *']
+
+[vars]
+REMINDER_TZ = 'Europe/Moscow'
+
+[[d1_databases]]
+binding = 'DB'
+database_name = 'schedule-bot-db'
+database_id = '3d64f014-42dc-4913-8353-5910b6d5bcb9'
